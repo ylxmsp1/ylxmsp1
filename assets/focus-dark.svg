@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Research and systems focus">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .blink { animation: blink 1.15s steps(1) infinite; }
+      @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="338" rx="16" fill="#070b14" stroke="#1c2c4d" stroke-width="2"/>
+  <path d="M1 17C1 8.2 8.2 1 17 1H1183C1191.8 1 1199 8.2 1199 17V52H1Z" fill="#0e1628"/>
+  <line x1="1" y1="52" x2="1199" y2="52" stroke="#1c2c4d"/>
+  <circle cx="28" cy="27" r="6" fill="#ff5f57"/>
+  <circle cx="48" cy="27" r="6" fill="#febc2e"/>
+  <circle cx="68" cy="27" r="6" fill="#28c840"/>
+  <text class="mono" x="92" y="32" fill="#8aa0c7" font-size="13">ylxmsp1@lab: ~/focus — zsh</text>
+
+  <text class="mono" x="36" y="84" fill="#7dffb3" font-size="15">$ cat focus.spec</text>
+  <rect class="blink" x="196" y="72" width="8" height="15" fill="#7dffb3"/>
+
+  <text class="mono" x="36" y="118" fill="#3ee0ff" font-size="15">01</text><text class="sans" x="78" y="118" fill="#e6eefc" font-size="18" font-weight="600">LLM Post-Training &amp; Reasoning</text><text class="mono" x="78" y="144" fill="#8aa0c7" font-size="14">SFT  ·  GRPO  ·  Verifiable Rewards</text><text class="mono" x="36" y="196" fill="#a99bff" font-size="15">02</text><text class="sans" x="78" y="196" fill="#e6eefc" font-size="18" font-weight="600">High-Throughput Inference &amp; Quantization</text><text class="mono" x="78" y="222" fill="#8aa0c7" font-size="14">vLLM  ·  llama.cpp  ·  FP8 / GGUF  ·  CUDA</text><text class="mono" x="36" y="274" fill="#7dffb3" font-size="15">03</text><text class="sans" x="78" y="274" fill="#e6eefc" font-size="18" font-weight="600">Autonomous Agents &amp; Evaluation Systems</text><text class="mono" x="78" y="300" fill="#8aa0c7" font-size="14">tool use  ·  graders  ·  contamination audits</text>
+
+  <line x1="36" y1="312" x2="1164" y2="312" stroke="#15233d"/>
+  <text class="mono" x="36" y="330" fill="#8aa0c7" font-size="12">status: building in public   ·   stack: pytorch / cuda / transformers   ·   mode: reasoning + inference</text>
+
+<g>
+    <rect x="764" y="74" width="392" height="214" rx="14" fill="#0b1324" stroke="#1c2c4d"/>
+    <text class="mono" x="792" y="96" fill="#8aa0c7" font-size="12" letter-spacing="1.8">TENSOR  ·  ATTENTION MAP</text>
+    <rect x="792" y="108" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.29"/><rect x="825" y="108" width="26" height="26" rx="5" fill="#a99bff" opacity="0.48"/><rect x="858" y="108" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.76"/><rect x="891" y="108" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.42"/><rect x="924" y="108" width="26" height="26" rx="5" fill="#a99bff" opacity="0.62"/><rect x="957" y="108" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.34"/><rect x="990" y="108" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.71"/><rect x="1023" y="108" width="26" height="26" rx="5" fill="#a99bff" opacity="0.53"/><rect x="1056" y="108" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.44"/><rect x="792" y="141" width="26" height="26" rx="5" fill="#a99bff" opacity="0.58"/><rect x="825" y="141" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.31"/><rect x="858" y="141" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.45"/><rect x="891" y="141" width="26" height="26" rx="5" fill="#a99bff" opacity="0.84"/><rect x="924" y="141" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.37"/><rect x="957" y="141" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.66"/><rect x="990" y="141" width="26" height="26" rx="5" fill="#a99bff" opacity="0.40"/><rect x="1023" y="141" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.78"/><rect x="1056" y="141" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.55"/><rect x="792" y="174" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.35"/><rect x="825" y="174" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.68"/><rect x="858" y="174" width="26" height="26" rx="5" fill="#a99bff" opacity="0.51"/><rect x="891" y="174" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.32"/><rect x="924" y="174" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.81"/><rect x="957" y="174" width="26" height="26" rx="5" fill="#a99bff" opacity="0.47"/><rect x="990" y="174" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.59"/><rect x="1023" y="174" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.39"/><rect x="1056" y="174" width="26" height="26" rx="5" fill="#a99bff" opacity="0.69"/><rect x="792" y="207" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.73"/><rect x="825" y="207" width="26" height="26" rx="5" fill="#a99bff" opacity="0.43"/><rect x="858" y="207" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.63"/><rect x="891" y="207" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.55"/><rect x="924" y="207" width="26" height="26" rx="5" fill="#a99bff" opacity="0.30"/><rect x="957" y="207" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.71"/><rect x="990" y="207" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.50"/><rect x="1023" y="207" width="26" height="26" rx="5" fill="#a99bff" opacity="0.67"/><rect x="1056" y="207" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.36"/><rect x="792" y="240" width="26" height="26" rx="5" fill="#a99bff" opacity="0.40"/><rect x="825" y="240" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.78"/><rect x="858" y="240" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.33"/><rect x="891" y="240" width="26" height="26" rx="5" fill="#a99bff" opacity="0.60"/><rect x="924" y="240" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.68"/><rect x="957" y="240" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.37"/><rect x="990" y="240" width="26" height="26" rx="5" fill="#a99bff" opacity="0.75"/><rect x="1023" y="240" width="26" height="26" rx="5" fill="#7dffb3" opacity="0.45"/><rect x="1056" y="240" width="26" height="26" rx="5" fill="#3ee0ff" opacity="0.61"/>
+  </g>
+</svg>
