@@ -48,13 +48,23 @@
 
 ## Current Research & Build Focus
 
-This profile is the working surface for AI and LLM systems work. Published project repositories will be listed here as they land. Until then, the active directions are:
+This profile is the working surface for AI and LLM systems work. The active directions are:
 
 | Track | What it covers |
 | --- | --- |
 | **Reasoning & post-training** | Supervised fine-tuning, GRPO, and rewards that can be checked by a program rather than a vibe. |
 | **Inference systems** | Serving and quantization paths: vLLM, llama.cpp, FP8 and GGUF, and CUDA-side throughput. |
 | **Agents & evaluation** | Tool-using agents, automatic graders, and checks that keep training data from leaking into eval sets. |
+
+
+<br/>
+
+## Featured Repositories
+
+| Repository | Language | License | What it does |
+| --- | --- | --- | --- |
+| [lora-param-calc](https://github.com/ylxmsp1/lora-param-calc) | Python | MIT | Calculates LoRA, QLoRA, and DoRA trainable parameters, optimizer states, and fine-tuning VRAM. |
+| [grpo-reward-audit](https://github.com/ylxmsp1/grpo-reward-audit) | Python | MIT | Audits GRPO rollout groups, zero-variance reward collapse, length-bias correlations, and n-gram train/test overlap. |
 
 <div align="center">
 
