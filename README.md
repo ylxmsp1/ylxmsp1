@@ -66,6 +66,7 @@ This profile is the working surface for AI and LLM systems work. The active dire
 | [lora-param-calc](https://github.com/ylxmsp1/lora-param-calc) | Python | MIT | Calculates LoRA, QLoRA, and DoRA trainable parameters, optimizer states, and fine-tuning VRAM. |
 | [grpo-reward-audit](https://github.com/ylxmsp1/grpo-reward-audit) | Python | MIT | Audits GRPO rollout groups, zero-variance reward collapse, length-bias correlations, and n-gram train/test overlap. |
 | [dpo-margin-lab](https://github.com/ylxmsp1/dpo-margin-lab) | Python | MIT | Computes DPO, IPO, and SimPO preference margins, implicit rewards, reward accuracy, and a reference log-ratio. |
+| [agent-trajectory-eval](https://github.com/ylxmsp1/agent-trajectory-eval) | Python | MIT | Audits multi-step agent trajectories for step efficiency, loops and thrash, failure recovery, and reward attribution. |
 
 <div align="center">
 
