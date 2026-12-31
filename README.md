@@ -67,6 +67,7 @@ This profile is the working surface for AI and LLM systems work. The active dire
 | [grpo-reward-audit](https://github.com/ylxmsp1/grpo-reward-audit) | Python | MIT | Audits GRPO rollout groups, zero-variance reward collapse, length-bias correlations, and n-gram train/test overlap. |
 | [dpo-margin-lab](https://github.com/ylxmsp1/dpo-margin-lab) | Python | MIT | Computes DPO, IPO, and SimPO preference margins, implicit rewards, reward accuracy, and a reference log-ratio. |
 | [agent-trajectory-eval](https://github.com/ylxmsp1/agent-trajectory-eval) | Python | MIT | Audits multi-step agent trajectories for step efficiency, loops and thrash, failure recovery, and reward attribution. |
+| [tool-call-fuzzer](https://github.com/ylxmsp1/tool-call-fuzzer) | Python | MIT | Generates malformed and boundary tool-call arguments from JSON Schemas and checks that validation rejects them. |
 
 <div align="center">
 
