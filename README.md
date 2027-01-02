@@ -10,6 +10,7 @@
 
 <a href="https://github.com/ylxmsp1?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0b1220?style=for-the-badge&logo=github&logoColor=3ee0ff" alt="Repositories"></a>
 <a href="https://github.com/ylxmsp1"><img src="https://img.shields.io/badge/Profile-ylxmsp1-111827?style=for-the-badge&logo=github&logoColor=white" alt="Profile"></a>
+<a href="https://ylxmsp1.github.io"><img src="https://img.shields.io/badge/Blog-0b1220?style=for-the-badge&logo=rss&logoColor=3ee0ff" alt="Blog"></a>
 
 </div>
 
